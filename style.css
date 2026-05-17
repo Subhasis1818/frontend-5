@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+    font-family: Arial;
+}
+.main1{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    background: url("https://images.unsplash.com/photo-1518173946687-a4c8892bbd9f?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size:cover ;
+    background-position: center;
+    border: 13px solid white;
+    border-radius: 10px;
+
+}
+.main1 .nav{
+    height: 10%;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 2%;
+    padding-right: 2%;
+    align-items: center;
+    width: 100%;
+    color: white;
+}
+.main1 .nav .val{
+    display: flex;
+    gap:5vw;
+}
+.main1 .nav .val .subscribe{
+    padding:2px;
+    border:1px solid white;
+    margin-top:-2px;
+}
+
+.main1 .center{
+    position: relative;
+    height: 90%;
+    
+
+}
+.main1 .center .val{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    
+}
+.main1 .center .val h1{
+    font-size:8vw;
+}
+.main1 .center .val p{
+    font-size:1.5vw;
+}
+.main1 .center .val .bar{
+    height: 0.5vw;
+    width: 4vw;
+    background-color: white;
+}
+
+.main2 {
+    position: relative;
+    height: 80%;
+    width: 100%;
+    background-color: rgb(234, 234, 234);
+    border: 13px solid white;
+    border-radius: 10px;
+}
+.center2{
+    position: relative;
+    height: 90%;
+    width: 70%;
+    position: relative;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.center2 h1{
+    margin-top: 1%;
+    font-size: 3vw;
+}
+.center2 .br{
+    height: 1%;
+    width: 10%;
+    background-color: rgb(0, 0, 0);
+    
+}
+
+.center2 .box{
+    
+    width: 100%;
+    height: 80%;
+    display: flex;
+    justify-content: space-between;
+}
+.center2 .box .cards{
+    height: 100%;
+    width:30%;
+    background-color: pink;
+    
+}
+.cards{
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.564);
+}
+.cards .picture{
+    height: 55%;
+    background-color: blue;
+    
+}
+.cards .text{
+    height: 45%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:-1px;
+    font-weight: bolder;
+    font-size:1vw;
+    
+    
+}
+.card1 .picture{
+    background:url(https://images.unsplash.com/photo-1511936606692-5e0d73f6b638?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position:top;
+    
+    
+}
+.card2 .picture{
+    background:url(https://images.unsplash.com/photo-1624817670169-57a1245cf3f1?q=80&w=1965&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position:center;
+    
+    
+}
+.card3 .picture{
+    background:url(https://images.unsplash.com/photo-1536431311719-398b6704d4cc?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position:center;
+    
+    
+}
+.main3{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    border: 13px solid white;
+    border-radius: 10px;
+
+
+}
+.main3 .box1{
+    width: 50%;
+    background: url(https://images.unsplash.com/photo-1621849400072-f554417f7051?q=80&w=1887&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+}
+.main3 .box2{
+    width: 50%;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 1.5vw;
+    font-weight:300;
+}
+.main4{
+    
+    height: 100%;
+    width: 100%;
+    border: 13px solid white;
+    border-radius: 10px;
+    
+}
+.main4 .box1{
+    height: 50%;
+    background-color: rgb(234, 234, 234);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.box1 input{
+    padding:0.5vw 5vw;
+}
+.box1 button{
+    padding:0.1vw 1vw;
+    border:1px solid black;
+}
+.main4 .box2{
+    height: 50%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+.main4 .box2 i{
+    font-weight: bolder;
+    margin-right: 1vw;
+}
+.main4 .box2 .b2{
+    display: flex;
+    gap: 1vw;
+}
+
